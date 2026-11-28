@@ -1,10 +1,6 @@
 library(readr)
 mushrooms <- read_csv("C:/Users/User/Downloads/mushrooms.csv")
 View(mushrooms)
-# 1. Build classification model with h2o.automl();
-# 2. Apply Cross-validation;
-# 3. Find threshold by max F1 score;
-# 4. Calculate Accuracy, AUC, GİNİ.
 library(tidyverse)
 library(data.table)
 library(skimr)
